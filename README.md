@@ -34,11 +34,12 @@ chmod +x uninstall.sh
 
 ## Install ShuRuFa
 
+安装输入法（德语键盘，请注意Z和Y的位置是颠倒的）
 ```bash
 bash install_pinyin.sh
 ```
 
-（立即试打）
+立即试打
 
 ```bash
 bash install_pinyin.sh run kate
