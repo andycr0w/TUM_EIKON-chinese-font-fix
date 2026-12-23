@@ -45,6 +45,8 @@ bash install_pinyin.sh run kate
 ```
 
 1.新建一个文本，点击`New Session`
+
+
 2.输入`nihao`看看能不能打出`你好`
 
 
