@@ -19,7 +19,7 @@ Install Chinese fonts without sudo in TUM EIKON Rechnerräume.
 
 ```bash
 git clone https://github.com/andycr0w/TUM_EIKON-chinese-font-fix.git
-cd TUM_EIKON-chinese-font-fix.git
+cd TUM_EIKON-chinese-font-fix
 
 chmod +x install.sh
 ./install.sh
@@ -36,13 +36,13 @@ chmod +x uninstall.sh
 
 安装输入法（德语键盘，请注意Z和Y的位置是颠倒的）
 ```bash
-bash install_pinyin.sh
+bash install-pinyin.sh
 ```
 
 立即试打
 
 ```bash
-bash install_pinyin.sh run kate
+bash install-pinyin.sh run kate
 ```
 
 1.新建一个文本，点击`New Session`
