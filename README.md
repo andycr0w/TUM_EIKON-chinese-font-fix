@@ -18,15 +18,10 @@ Install Chinese fonts without sudo in TUM EIKON Rechnerräume.
 ## Install
 
 ```bash
-git clone https://github.com/andycr0w/ubuntu-chinese-font-fix.git
-
-
-cd ubuntu-chinese-font-fix
-
+git clone https://github.com/andycr0w/TUM_EIKON-chinese-font-fix.git
+cd TUM_EIKON-chinese-font-fix.git
 
 chmod +x install.sh
-
-
 ./install.sh
 ```
 
@@ -34,7 +29,25 @@ chmod +x install.sh
 
 ```bash
 chmod +x uninstall.sh
-
-
 ./uninstall.sh
 ```
+
+## Install ShuRuFa
+
+```bash
+bash install_pinyin.sh
+```
+
+（立即试打）
+
+```bash
+bash install_pinyin.sh run kate
+```
+
+1.新建一个文本，点击`New Session`
+2.输入`nihao`看看能不能打出`你好`
+
+
+安装完成后，通常需要重新登录（Restart），之后在任务栏中输入法图标处切换。
+
+（快捷键为`Ctrl + Space`或`Shift`）
